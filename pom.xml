@@ -9,9 +9,9 @@
 		<relativePath/> <!-- lookup parent from repository -->
 	</parent>
 	<groupId>com.unaltech</groupId>
-	<artifactId>talha-spring</artifactId>
+	<artifactId>spring-playground</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
-	<name>talha-spring</name>
+	<name>spring-playground</name>
 	<description>Demo project for Stuffies</description>
 	<url/>
 	<licenses>
@@ -58,6 +58,10 @@
 			<artifactId>spring-boot-starter-test</artifactId>
 			<scope>test</scope>
 		</dependency>
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter-aop</artifactId>
+        </dependency>
 	</dependencies>
 
 	<build>
