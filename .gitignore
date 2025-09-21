@@ -18,6 +18,7 @@ target/
 *.iws
 *.iml
 *.ipr
+out/
 
 ### NetBeans ###
 /nbproject/private/
@@ -31,3 +32,76 @@ build/
 
 ### VS Code ###
 .vscode/
+
+### Logs ###
+*.log
+logs/
+*.out
+
+### OS-specific ###
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+
+### Maven ###
+log/
+!.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/maven-wrapper.properties
+
+### Gradle ###
+.gradle
+!gradle/wrapper/gradle-wrapper.jar
+
+### Spring Boot ###
+# Spring Boot devtools working directory
+.spring-boot-devtools.properties
+.spring-boot-devtools.json
+
+# Embedded Tomcat temp directory
+tomcat.*
+
+# Application-specific config (uncomment if needed)
+# application.properties
+# application.yml
+# application-*.yml
+
+### Package Files ###
+*.jar
+*.war
+*.ear
+
+### Temporary files ###
+*.swp
+*.swo
+*.tmp
+*.bak
+
+### Coverage / Reports ###
+/coverage/
+/jacoco.exec
+/site/
+/surefire-reports/
+/test-output/
+/out/
+/report/
+
+### Docker ###
+/docker-compose.override.yml
+/.docker/
+/.dockerignore
+
+### Others ###
+/bin/
+/tmp/
+/node_modules/
+/.env

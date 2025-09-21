@@ -8,5 +8,11 @@ spring:
   jpa:
     database-platform: org.hibernate.dialect.PostgreSQLDialect
     hibernate:
-      ddl-auto: update  # 'create', 'validate', etc.
+      ddl-auto: create
     show-sql: true  # Set to 'false' for production
+
+logging:
+  level:
+    root: INFO
+    org.springframework.web: DEBUG
+    com.example.myapp: TRACE

@@ -12,6 +12,9 @@ import lombok.*;
 @EqualsAndHashCode
 public class Product {
 
+    @ManyToOne
+    Category category;
+
     @Id
     @Column(name = "id")
     @GeneratedValue(strategy = GenerationType.IDENTITY)
@@ -19,5 +22,7 @@ public class Product {
 
     @Column(name = "name")
     private String name;
+
+
 
 }
