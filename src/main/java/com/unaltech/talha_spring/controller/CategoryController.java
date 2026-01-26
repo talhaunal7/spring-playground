@@ -1,6 +1,7 @@
 package com.unaltech.talha_spring.controller;
 
 import com.unaltech.talha_spring.controller.request.CategoryCreateRequest;
+import com.unaltech.talha_spring.entity.Category;
 import com.unaltech.talha_spring.service.CategoryService;
 import lombok.RequiredArgsConstructor;
 import org.springframework.http.HttpStatus;
@@ -30,6 +31,11 @@ public class CategoryController {
     public ResponseEntity<Void> removeProduct(@PathVariable Long id) {
         service.removeProduct(id);
         return new ResponseEntity<>(HttpStatus.OK);
+    }
+
+    @GetMapping("/{id}")
+    public ResponseEntity<Category> get(@PathVariable Long id){
+        return new ResponseEntity<>(service.getById(id), HttpStatus.OK);
     }
 
 

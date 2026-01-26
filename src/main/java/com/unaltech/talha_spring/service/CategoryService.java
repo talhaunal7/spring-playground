@@ -18,12 +18,6 @@ public class CategoryService {
     public void create(CategoryCreateRequest request){
         Category category=new Category();
         category.setName(request.getName());
-
-        Product p=new Product();
-        p.setName("iphone-13");
-        p.setCategory(category);
-
-        category.getProducts().add(p);
         repository.save(category);
     }
 
@@ -36,6 +30,10 @@ public class CategoryService {
 
     public void delete(Long id){
         repository.deleteById(id);
+    }
+
+    public Category getById(Long id){
+        return repository.findById(id).orElseThrow(()->new RuntimeException("category not found"));
     }
 
 }

@@ -11,12 +11,11 @@ import org.springframework.stereotype.Service;
 public class ProductService {
 
     private final ProductRepository repository;
+    private final CategoryService categoryService;
 
     public void create(ProductCreateRequest request) {
-        if (request.getName().equals("pencil")) {
-            throw new RuntimeException("nope");
-        }
         Product product = new Product();
+        product.setCategory(categoryService.getById(request.getCategoryId()));
         product.setName(request.getName());
         repository.save(product);
     }

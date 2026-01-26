@@ -15,7 +15,6 @@ import java.util.List;
 @EqualsAndHashCode
 public class Category {
 
-
     @Id
     @Column(name = "id")
     @GeneratedValue(strategy = GenerationType.IDENTITY)
